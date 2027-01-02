@@ -8,7 +8,7 @@
 
 I am a passionate software developer from India, specializing in full-stack web development. I focus on creating efficient, scalable applications using React, Node.js, and modern JavaScript frameworks.
 
-- 🌱 Currently learning **Next.js** and advanced React patterns
+- 🌱 Currently learning **Go lang**.
 - 💬 Experienced in **React**, **Express.js**, **JavaScript**, **TypeScript**, and related technologies
 - ⚙️ Working with **microservices**, **RabbitMQ**, **Redis**, and **Docker** on **Linux**
 - 📊 Using **Grafana** and **OpenTelemetry** for observability
